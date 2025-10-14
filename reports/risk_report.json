@@ -1,0 +1,21 @@
+{
+  "best_threshold": 0.45,
+  "tuned_f1_on_valid": 0.824,
+  "risk_buckets": {
+    "low": {
+      "count": 3918,
+      "defaults": 246,
+      "default_rate": 6.28
+    },
+    "medium": {
+      "count": 246,
+      "defaults": 103,
+      "default_rate": 41.87
+    },
+    "high": {
+      "count": 724,
+      "defaults": 718,
+      "default_rate": 99.17
+    }
+  }
+}
